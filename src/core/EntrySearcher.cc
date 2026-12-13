@@ -21,7 +21,7 @@
 #include <QStringList>
 #include <QtDebug>
 
-PreferenceItem<bool> EntrySearcher::allowRomajiSearch("", "allowRomajiSearch", false);
+PreferenceItem<bool> EntrySearcher::allowRomajiSearch("", "allowRomajiSearch", true);
 
 EntrySearcher::EntrySearcher(EntryType entryType) : _entryType(entryType) {
     QueryBuilder::Join::addTablePriority("training", -100);

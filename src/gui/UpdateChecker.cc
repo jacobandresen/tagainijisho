@@ -48,7 +48,7 @@ UpdateChecker::UpdateChecker(const QString &versionURL, QObject *parent)
 UpdateChecker::~UpdateChecker() = default;
 
 void UpdateChecker::checkForUpdates(bool beta) {
-    QNetworkRequest request(QUrl("http://www.tagaini.net" + _versionURL));
+    QNetworkRequest request(QUrl("https://www.tagaini.net" + _versionURL));
     request.setHeader(QNetworkRequest::UserAgentHeader,
                       QString("Tagaini Jisho %1 (%2)").arg(VERSION).arg(PLATFORM));
     _http->get(request);

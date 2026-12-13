@@ -62,7 +62,7 @@ UpdateChecker *_updateChecker = nullptr;
 UpdateChecker *_betaUpdateChecker = nullptr;
 
 PreferenceItem<QString> MainWindow::applicationFont("mainWindow", "defaultFont", "");
-PreferenceItem<bool> MainWindow::autoCheckUpdates("mainWindow", "autoCheckUpdates", true);
+PreferenceItem<bool> MainWindow::autoCheckUpdates("mainWindow", "autoCheckUpdates", false);
 PreferenceItem<bool> MainWindow::autoCheckBetaUpdates("mainWindow", "autoCheckBetaUpdates", false);
 PreferenceItem<int> MainWindow::updateCheckInterval("mainWindow", "updateCheckInterval", 3);
 
